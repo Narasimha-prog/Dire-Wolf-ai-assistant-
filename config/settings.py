@@ -12,7 +12,7 @@ class ProjectSettings(BaseSettings):
     # Points to the root of your assistant project
     BASE_DIR: Path = Path(__file__).resolve().parent.parent
     # Your actual coding workspace
-    WORKSPACE_ROOT: str = os.path.expanduser("~/work-spaces")
+    WORKSPACE_ROOT: str = os.path.expanduser("~/work-spaces/java-work-space")
     # Where ChromaDB saves the vector math
     DB_PATH: str = str(BASE_DIR / "memory_db")
 
@@ -26,6 +26,7 @@ class ProjectSettings(BaseSettings):
     
     # --- Inference Parameters (How the model 'thinks') ---
     TEMPERATURE: float = 0.2  # Lower = more precise/coding focus
+
     CONTEXT_WINDOW: int = 32768 # Qwen 2.5 supports high context
     
     # --- File System Scoping ---
@@ -35,7 +36,7 @@ class ProjectSettings(BaseSettings):
     }
     IGNORE_DIRS: Set[str] = {
         "node_modules", ".git", "venv", 
-        "target", "dist", "__pycache__"
+        "target", "dist", "__pycache__",".angular", ".cache", "bin", "obj",".metadata",".plugins","vendor","target", ".settings",
     }
 
     # --- Mobile Automation (ADB) ---
