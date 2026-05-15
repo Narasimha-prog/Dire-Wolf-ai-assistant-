@@ -216,3 +216,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python internals
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments (The big one!)
+venv/
+.env
+
+# Project specific
+memory_db/
+logs/
+current_screen.png
+
+# IDEs
+.vscode/
+.idea/
