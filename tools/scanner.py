@@ -30,6 +30,13 @@ class CodeScanner:
     def _index_file(self, path: Path):
         """Reads a file, chunks it, and sends it to Memory."""
         try:
+            base_chunk_id = f"{path}_0"
+            existing = self.memory.collection.get(ids=[base_chunk_id])
+            
+            if existing and existing['ids']:
+                # skip the file entirely if it's already safely stored on the SSD
+                print(f"  [SKIP] {path.name} is already indexed on SSD.")
+                return
             with open(path, 'r', encoding='utf-8') as f:
                 content = f.read()
             
