@@ -15,8 +15,7 @@ class CodeScanner:
         count = 0
         print(f"🚀 Starting scan in: {workspace}")
         for root, dirs, files in os.walk(workspace):
-            # Java Developer Tip: This modifies the 'dirs' list in-place 
-            # to skip folders like 'venv' or 'node_modules'
+           
             dirs[:] = [d for d in dirs if d not in self.ignored]
 
             for file in files:
@@ -44,7 +43,7 @@ class CodeScanner:
             chunk_size = 3000 
             
             # 2. Slice the content into chunks using a list comprehension
-            # This is the [start:stop] slicing we discussed!
+          
             chunks = [content[i:i + chunk_size] for i in range(0, len(content), chunk_size)]
             # VERBOSE LOGGING: See if it's working
             print(f"  [VERBOSE] Indexing {path.name}: {len(chunks)} chunks found.")

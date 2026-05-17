@@ -1,6 +1,6 @@
 # Dire-Wolf-ai-assistant-
 Ai assistant 
-
+```
 Dire-Wolf-ai-assistant/
 ├── main.py                 # Entry point: The Manager/Orchestrator
 ├── config/                 # Configuration & Environment
@@ -22,3 +22,4 @@ Dire-Wolf-ai-assistant/
 ├── memory_db/              # ChromaDB persistent storage (Vector DB)
 ├── logs/                   # System & Task logs for debugging
 └── venv/                   # Python 3.14 Environment
+````
